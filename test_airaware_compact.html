@@ -1,0 +1,43 @@
+<!--
+    PHAN AirAware Widget 
+    Copyright (C) 2025 Public Health Action Network
+    Author: Tarz L
+
+    This program is free software: you can redistribute it and/or modify
+    it under the terms of the GNU General Public License as published by
+    the Free Software Foundation, either version 3 of the License, or
+    (at your option) any later version.
+
+    This program is distributed in the hope that it will be useful,
+    but WITHOUT ANY WARRANTY; without even the implied warranty of
+    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+    GNU General Public License for more details.
+
+    You should have received a copy of the GNU General Public License
+    along with this program.  If not, see <https://www.gnu.org/licenses/>.
+-->
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Powered By PHAN — Widget Demo (Compact + Scroll)</title>
+  <link rel="stylesheet" href="./phan_airaware_widget.css">
+  <style>header{padding:16px 20px} main{padding:0 20px 120px} .note{color:#9CA3AF}</style>
+</head>
+<body>
+  <header>
+    <h1>Powered By PHAN — Widget Demo</h1>
+    <p class="note">Smaller popup, scrollable body, topmost z-index, and a logo cell with min-width 200px without header/borders.</p>
+  </header>
+  <main>
+    <div id="phan-airaware-widget"></div>
+  </main>
+
+  <script src="./phan_airaware_widget.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      PhanAirAwareWidget.initPopup({ containerId: 'phan-airaware-widget', showClose: false });
+    });
+  </script>
+</body>
+</html>
